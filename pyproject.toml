@@ -1,0 +1,27 @@
+[project]
+name = "tz-new"
+version = "0.1.0"
+description = "Library API — Technical Assessment"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.6",
+    "sqlalchemy>=2.0.36",
+    "pydantic-settings>=2.7.0",
+    "alembic>=1.14.0",
+    "asyncpg>=0.30.0",
+    "uvicorn>=0.34.0",
+    "greenlet>=3.1.1",
+    "dependency-injector>=4.49.0",
+    "dishka>=1.9.1",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.0",
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.24.0",
+    "ruff>=0.8.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

@@ -1,0 +1,2 @@
+class AuthorService:
+    pass
